@@ -1,0 +1,11 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "altair>=6.1.0",
+    "pandas>=3.0.2",
+    "psycopg2-binary>=2.9.12",
+    "streamlit>=1.56.0",
+]
